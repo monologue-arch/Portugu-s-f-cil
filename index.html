@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caderno de Português — gramática, ortografia e verbos</title>
+<meta name="description" content="Site para estudar português: classes gramaticais, ortografia, conjugação verbal e um quiz para praticar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="pular-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<header class="cabecalho" id="topo">
+  <div class="cabecalho__conteudo">
+    <a class="marca" href="#topo">
+      <span class="marca__selo">Ç</span>
+      <span class="marca__texto">Caderno de Português</span>
+    </a>
+
+    <button class="menu-alternar" id="menu-alternar" type="button" aria-expanded="false" aria-controls="navegacao">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span class="sr-only">Abrir menu</span>
+    </button>
+
+    <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+      <a href="#topo" class="navegacao__link">Início</a>
+      <a href="#gramatica" class="navegacao__link navegacao__link--gramatica">Gramática</a>
+      <a href="#ortografia" class="navegacao__link navegacao__link--ortografia">Ortografia</a>
+      <a href="#verbos" class="navegacao__link navegacao__link--verbos">Verbos</a>
+      <a href="#quiz" class="navegacao__link navegacao__link--quiz">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <section class="hero">
+    <div class="hero__letras" aria-hidden="true">
+      <span style="--x:6%; --y:20%; --r:-10deg; --atraso:0s;">ã</span>
+      <span style="--x:86%; --y:14%; --r:8deg; --atraso:.6s;">ç</span>
+      <span style="--x:14%; --y:78%; --r:6deg; --atraso:1.2s;">õ</span>
+      <span style="--x:80%; --y:72%; --r:-7deg; --atraso:.3s;">â</span>
+      <span style="--x:48%; --y:90%; --r:4deg; --atraso:.9s;">á</span>
+      <span style="--x:50%; --y:6%; --r:-4deg; --atraso:1.5s;">ê</span>
+    </div>
+    <div class="hero__conteudo revelar" id="hero-conteudo">
+      <p class="etiqueta">gramática · ortografia · verbos · quiz</p>
+      <h1>Português sem enrolação</h1>
+      <p class="hero__texto">Gramática, ortografia e verbos organizados num só lugar — e um quiz no final para ver o que ficou.</p>
+      <div class="hero__acoes">
+        <a href="#gramatica" class="botao botao--principal">Começar a estudar</a>
+        <a href="#quiz" class="botao botao--fantasma">Ir direto ao quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--gramatica" id="gramatica">
+    <div class="secao__cabecalho revelar">
+      <p class="etiqueta etiqueta--capitulo">Capítulo 1</p>
+      <h2>Gramática</h2>
+      <p class="secao__lead">Da classe gramatical à estrutura da frase — o esqueleto da língua portuguesa.</p>
+    </div>
+
+    <div class="subsecao">
+      <h3>As 10 classes gramaticais</h3>
+      <p class="instrucao">Toque num cartão para ver a definição e um exemplo.</p>
+
+      <div class="grade-classes revelar" id="grade-classes">
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Substantivo</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Nomeia seres, lugares, sentimentos e ideias.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> cidade, alegria, Maria</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Artigo</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Vem antes do substantivo e indica gênero, número e se ele é conhecido ou não.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> o, a, um, uma</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Adjetivo</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Atribui uma qualidade ou característica ao substantivo.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> casa grande, dia claro</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Numeral</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Indica quantidade, ordem, múltiplo ou fração.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> três, segundo, dobro</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Pronome</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Substitui ou acompanha o substantivo na frase.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> eu, meu, aquele, que</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--variavel">variável</span>
+              <span class="cartao-classe__nome">Verbo</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Exprime ação, estado ou fenômeno, variando em tempo, modo e pessoa.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> correr, estar, chover</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--invariavel">invariável</span>
+              <span class="cartao-classe__nome">Advérbio</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Modifica o verbo, o adjetivo ou outro advérbio, indicando uma circunstância.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> rapidamente, muito, aqui</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--invariavel">invariável</span>
+              <span class="cartao-classe__nome">Preposição</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Liga dois termos, criando uma relação de sentido entre eles.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> de, para, com, sobre</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--invariavel">invariável</span>
+              <span class="cartao-classe__nome">Conjunção</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Liga orações ou palavras de mesma função dentro da frase.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> e, mas, porque, se</p>
+            </span>
+          </span>
+        </button>
+
+        <button class="cartao-classe" type="button">
+          <span class="cartao-classe__inner">
+            <span class="cartao-classe__frente">
+              <span class="cartao-classe__etiqueta cartao-classe__etiqueta--invariavel">invariável</span>
+              <span class="cartao-classe__nome">Interjeição</span>
+            </span>
+            <span class="cartao-classe__verso">
+              <p>Expressa emoções ou sensações de forma repentina.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> ah!, socorro!, que pena!</p>
+            </span>
+          </span>
+        </button>
+
+      </div>
+      <noscript><p class="aviso-noscript">Ative o JavaScript para virar os cartões e ver a definição de cada classe.</p></noscript>
+    </div>
+
+    <div class="subsecao">
+      <h3>Tópicos essenciais</h3>
+      <p class="instrucao">Clique para abrir cada tópico.</p>
+
+      <div class="acordeon revelar" id="acordeon-gramatica">
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-concordancia" id="cabecalho-concordancia">
+              <span class="acordeon__titulo">Concordância verbal e nominal</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-concordancia" role="region" aria-labelledby="cabecalho-concordancia">
+              <p>O verbo concorda em número e pessoa com o sujeito; o adjetivo concorda em gênero e número com o substantivo a que se refere.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Os alunos chegaram cedo. · As portas estavam abertas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-regencia" id="cabecalho-regencia">
+              <span class="acordeon__titulo">Regência verbal e nominal</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-regencia" role="region" aria-labelledby="cabecalho-regencia">
+              <p>Define a relação entre um verbo ou um nome e os termos que ele exige, muitas vezes por meio de uma preposição específica.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Gosto de música. · Ele é obediente aos pais.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-crase" id="cabecalho-crase">
+              <span class="acordeon__titulo">Crase</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-crase" role="region" aria-labelledby="cabecalho-crase">
+              <p>É a fusão da preposição "a" com o artigo feminino "a" (ou "as"), marcada pelo acento grave. Aparece antes de palavras femininas que aceitariam o artigo "a".</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Fui à escola. (vou a + a escola)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-pontuacao" id="cabecalho-pontuacao">
+              <span class="acordeon__titulo">Pontuação</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-pontuacao" role="region" aria-labelledby="cabecalho-pontuacao">
+              <p>Os sinais de pontuação organizam o texto e indicam pausas, entonação e limites entre ideias dentro da frase.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> a vírgula separa itens de uma enumeração; o ponto e vírgula separa orações mais longas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-figuras" id="cabecalho-figuras">
+              <span class="acordeon__titulo">Figuras de linguagem</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-figuras" role="region" aria-labelledby="cabecalho-figuras">
+              <p>São recursos expressivos que tornam a comunicação mais rica e sugestiva, muito usados na literatura e no dia a dia.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> "Seus olhos são duas estrelas" é uma metáfora.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="item-acordeon">
+          <h4 class="acordeon__h">
+            <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-sintaxe" id="cabecalho-sintaxe">
+              <span class="acordeon__titulo">Termos da oração</span>
+              <span class="acordeon__icone" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <div class="acordeon__painel-wrapper">
+            <div class="acordeon__painel" id="painel-sintaxe" role="region" aria-labelledby="cabecalho-sintaxe">
+              <p>Toda oração se organiza em torno de um sujeito, um predicado e complementos, como o objeto direto e o objeto indireto.</p>
+              <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> O menino comprou um livro. (sujeito + verbo + objeto direto)</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--ortografia" id="ortografia">
+    <div class="secao__cabecalho revelar">
+      <p class="etiqueta etiqueta--capitulo">Capítulo 2</p>
+      <h2>Ortografia</h2>
+      <p class="secao__lead">As trocas e regras que mais causam dúvida na hora de escrever.</p>
+    </div>
+
+    <div class="acordeon revelar" id="acordeon-ortografia">
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-acentuacao" id="cabecalho-acentuacao">
+            <span class="acordeon__titulo">Acentuação gráfica</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-acentuacao" role="region" aria-labelledby="cabecalho-acentuacao">
+            <p>Palavras oxítonas, paroxítonas e proparoxítonas seguem regras próprias de acentuação. As proparoxítonas são sempre acentuadas.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> café (oxítona) · fácil (paroxítona) · lâmpada (proparoxítona)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-porque" id="cabecalho-porque">
+            <span class="acordeon__titulo">Por que, por quê, porque e porquê</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-porque" role="region" aria-labelledby="cabecalho-porque">
+            <p>"Por que" aparece em perguntas, diretas ou indiretas. "Por quê" fica no fim da frase. "Porque" introduz uma explicação. "Porquê" é substantivo e costuma vir com artigo.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Por que você chegou atrasado? · Ele faltou porque estava doente. · Ninguém sabe o porquê.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-mas-mais" id="cabecalho-mas-mais">
+            <span class="acordeon__titulo">Mas ou mais</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-mas-mais" role="region" aria-labelledby="cabecalho-mas-mais">
+            <p>"Mas" é conjunção e equivale a "porém". "Mais" indica quantidade ou intensidade.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Queria ir, mas estava chovendo. · Quero mais café.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-ha-a" id="cabecalho-ha-a">
+            <span class="acordeon__titulo">Há ou a (tempo)</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-ha-a" role="region" aria-labelledby="cabecalho-ha-a">
+            <p>"Há" (do verbo haver) indica tempo passado. "A" indica tempo futuro, sem ideia de existência.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> Cheguei há uma hora. · Chego daqui a uma hora.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-hifen" id="cabecalho-hifen">
+            <span class="acordeon__titulo">Uso do hífen</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-hifen" role="region" aria-labelledby="cabecalho-hifen">
+            <p>Depois do Acordo Ortográfico, o hífen é usado sobretudo em palavras compostas e com alguns prefixos, dependendo da letra inicial da palavra seguinte.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> guarda-chuva · auto-observação · autoescola (sem hífen)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="item-acordeon">
+        <h4 class="acordeon__h">
+          <button class="acordeon__cabecalho" type="button" aria-expanded="false" aria-controls="painel-confusoes" id="cabecalho-confusoes">
+            <span class="acordeon__titulo">Confusões comuns de grafia</span>
+            <span class="acordeon__icone" aria-hidden="true"></span>
+          </button>
+        </h4>
+        <div class="acordeon__painel-wrapper">
+          <div class="acordeon__painel" id="painel-confusoes" role="region" aria-labelledby="cabecalho-confusoes">
+            <p>Algumas palavras se escrevem de forma parecida ou têm som semelhante, mas seguem regras diferentes. Na dúvida, vale conferir num dicionário.</p>
+            <p class="exemplo"><span class="exemplo__rotulo">ex.:</span> empresa (não empreza) · chuva (não xuva) · viagem, substantivo (não viajem, do verbo viajar)</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="secao secao--verbos" id="verbos">
+    <div class="secao__cabecalho revelar">
+      <p class="etiqueta etiqueta--capitulo">Capítulo 3</p>
+      <h2>Verbos</h2>
+      <p class="secao__lead">Veja como falar, comer e partir se conjugam em três tempos diferentes.</p>
+    </div>
+
+    <p class="instrucao">Os verbos regulares se dividem em três conjugações, de acordo com a terminação do infinitivo: <strong>-AR</strong> (falar), <strong>-ER</strong> (comer) e <strong>-IR</strong> (partir).</p>
+
+    <div class="bloco-verbos revelar">
+      <div class="abas-verbos" role="tablist" aria-label="Tempos verbais">
+        <button class="aba is-ativa" type="button" role="tab" aria-selected="true" aria-controls="painel-presente" id="aba-presente" data-tempo="presente">Presente do Indicativo</button>
+        <button class="aba" type="button" role="tab" aria-selected="false" aria-controls="painel-verbo-preterito" id="aba-preterito" tabindex="-1" data-tempo="preterito">Pretérito Perfeito</button>
+        <button class="aba" type="button" role="tab" aria-selected="false" aria-controls="painel-futuro" id="aba-futuro" tabindex="-1" data-tempo="futuro">Futuro do Presente</button>
+      </div>
+
+      <div class="painel-aba" id="painel-presente" role="tabpanel" aria-labelledby="aba-presente" data-tempo="presente">
+        <div class="tabela-scroll">
+          <table class="tabela-verbos">
+            <caption class="sr-only">Presente do Indicativo</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pessoa</th>
+                <th scope="col">falar <span>1ª conj.</span></th>
+                <th scope="col">comer <span>2ª conj.</span></th>
+                <th scope="col">partir <span>3ª conj.</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">eu</th><td>falo</td><td>como</td><td>parto</td></tr>
+              <tr><th scope="row">tu</th><td>falas</td><td>comes</td><td>partes</td></tr>
+              <tr><th scope="row">ele / ela</th><td>fala</td><td>come</td><td>parte</td></tr>
+              <tr><th scope="row">nós</th><td>falamos</td><td>comemos</td><td>partimos</td></tr>
+              <tr><th scope="row">vós</th><td>falais</td><td>comeis</td><td>partis</td></tr>
+              <tr><th scope="row">eles / elas</th><td>falam</td><td>comem</td><td>partem</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="painel-aba" id="painel-verbo-preterito" role="tabpanel" aria-labelledby="aba-preterito" data-tempo="preterito" hidden>
+        <div class="tabela-scroll">
+          <table class="tabela-verbos">
+            <caption class="sr-only">Pretérito Perfeito</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pessoa</th>
+                <th scope="col">falar <span>1ª conj.</span></th>
+                <th scope="col">comer <span>2ª conj.</span></th>
+                <th scope="col">partir <span>3ª conj.</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">eu</th><td>falei</td><td>comi</td><td>parti</td></tr>
+              <tr><th scope="row">tu</th><td>falaste</td><td>comeste</td><td>partiste</td></tr>
+              <tr><th scope="row">ele / ela</th><td>falou</td><td>comeu</td><td>partiu</td></tr>
+              <tr><th scope="row">nós</th><td>falamos</td><td>comemos</td><td>partimos</td></tr>
+              <tr><th scope="row">vós</th><td>falastes</td><td>comestes</td><td>partistes</td></tr>
+              <tr><th scope="row">eles / elas</th><td>falaram</td><td>comeram</td><td>partiram</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="painel-aba" id="painel-futuro" role="tabpanel" aria-labelledby="aba-futuro" data-tempo="futuro" hidden>
+        <div class="tabela-scroll">
+          <table class="tabela-verbos">
+            <caption class="sr-only">Futuro do Presente</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pessoa</th>
+                <th scope="col">falar <span>1ª conj.</span></th>
+                <th scope="col">comer <span>2ª conj.</span></th>
+                <th scope="col">partir <span>3ª conj.</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">eu</th><td>falarei</td><td>comerei</td><td>partirei</td></tr>
+              <tr><th scope="row">tu</th><td>falarás</td><td>comerás</td><td>partirás</td></tr>
+              <tr><th scope="row">ele / ela</th><td>falará</td><td>comerá</td><td>partirá</td></tr>
+              <tr><th scope="row">nós</th><td>falaremos</td><td>comeremos</td><td>partiremos</td></tr>
+              <tr><th scope="row">vós</th><td>falareis</td><td>comereis</td><td>partireis</td></tr>
+              <tr><th scope="row">eles / elas</th><td>falarão</td><td>comerão</td><td>partirão</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <noscript><style>.painel-aba[hidden]{display:block !important;}</style></noscript>
+    </div>
+
+    <div class="nota-verbos revelar">
+      <h3>Três modos, três atitudes</h3>
+      <ul>
+        <li><strong>Indicativo</strong> — fatos certos. <span class="exemplo">"Eu estudo português."</span></li>
+        <li><strong>Subjuntivo</strong> — dúvida, desejo ou hipótese. <span class="exemplo">"Espero que eu estude mais."</span></li>
+        <li><strong>Imperativo</strong> — ordem, pedido ou conselho. <span class="exemplo">"Estude todos os dias."</span></li>
+      </ul>
+      <p>Verbos irregulares, como <em>ser</em>, <em>ir</em>, <em>ter</em> e <em>fazer</em>, fogem desse padrão e mudam o radical conforme o tempo verbal — por isso vale a pena memorizar suas conjugações à parte.</p>
+    </div>
+  </section>
+
+  <section class="secao secao--quiz" id="quiz">
+    <div class="secao__cabecalho revelar">
+      <p class="etiqueta etiqueta--capitulo">Capítulo 4</p>
+      <h2>Quiz</h2>
+      <p class="secao__lead">Oito perguntas para testar o que você revisou até aqui.</p>
+    </div>
+
+    <div class="quiz revelar" id="quiz-app">
+      <noscript><p class="aviso-noscript">Ative o JavaScript para responder ao quiz.</p></noscript>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>Caderno de Português — feito para estudar com calma.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
